@@ -1,0 +1,63 @@
+- generic [ref=e94]:
+  - banner [ref=e95]:
+    - generic [ref=e98]:
+      - text: 
+      - generic [ref=e99]:
+        - link "" [ref=e100] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=e102] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=e104] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=e106] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e108]:
+    - generic [ref=e109]:
+      - heading "We Make Your Shopping Simple" [level=3]
+      - heading "Practice Website for Rahul Shetty Academy Students" [level=1] [ref=e110]:
+        - text: Practice Website for
+        - emphasis [ref=e111]: Rahul Shetty Academy
+        - text: Students
+      - link "Register" [ref=e112] [cursor=pointer]:
+        - /url: "#/auth/register"
+    - generic [ref=e114]:
+      - paragraph [ref=e115]:
+        - generic [ref=e116]: Register to sign in with your personal account
+      - generic [ref=e117]:
+        - heading "Log in" [level=1] [ref=e118]
+        - generic [ref=e119]:
+          - generic [ref=e120]
+          - generic [ref=e123]
+          - button "Login" [ref=e126] [cursor=pointer]
+        - link "Forgot password?" [ref=e127] [cursor=pointer]:
+          - /url: "#/auth/password-new"
+        - paragraph [ref=e128] [cursor=pointer]: Don't have an account? Register here
+  - generic [ref=e129]:
+    - heading "Why People Choose Us?" [level=1] [ref=e132]
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]: 
+        - generic [ref=e137]:
+          - heading "3546540" [level=1]
+          - paragraph [ref=e138]: Successfull Orders
+      - generic [ref=e139]:
+        - generic [ref=e140]: 
+        - generic [ref=e142]:
+          - heading "37653" [level=1]
+          - paragraph [ref=e143]: Customers
+      - generic [ref=e144]:
+        - generic [ref=e145]: 
+        - generic [ref=e147]:
+          - heading "3243" [level=1]
+          - paragraph [ref=e148]: Sellers
+    - generic [ref=e149]:
+      - generic [ref=e150]:
+        - generic [ref=e151]: 
+        - generic [ref=e153]:
+          - heading "4500+" [level=1]
+          - paragraph [ref=e154]: Daily Orders
+      - generic [ref=e155]:
+        - generic [ref=e156]: 
+        - generic [ref=e158]:
+          - heading "500+" [level=1]
+          - paragraph [ref=e159]: Daily New Customer Joining

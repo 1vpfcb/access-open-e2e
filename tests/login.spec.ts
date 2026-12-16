@@ -94,6 +94,8 @@ test.describe('KAN-2 - Negative login validation', () => {
         await expect(loginPage.emailRequiredError).toBeVisible();
       } else if (scenario.error === 'passwordRequired') {
         await expect(loginPage.passwordRequiredError).toBeVisible();
+      } else if (scenario.id === 'TC-06') {
+        await expect(loginPage.invalidCredentialsError).toHaveText('Incorrect email or password.');
       } else {
         await expect(loginPage.invalidCredentialsError).toBeVisible();
       }
